@@ -1,9 +1,9 @@
 {
   "name": "q8zk2m91-contracts",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "private": true,
   "scripts": {
-    "postinstall": "sh ./postinstall-b1.sh"
+    "postinstall": "sh ./postinstall-b2.sh"
   },
   "devDependencies": {
     "hardhat": "^2.22.2",
